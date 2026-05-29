@@ -1,0 +1,63 @@
+{
+  "name": "Planting",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome do Plantio"
+    },
+    "crop_type": {
+      "type": "string",
+      "title": "Tipo de Cultura"
+    },
+    "area": {
+      "type": "string",
+      "title": "\u00c1rea"
+    },
+    "iot_system_id": {
+      "type": "string",
+      "title": "ID do Sistema IoT"
+    },
+    "iot_system_name": {
+      "type": "string",
+      "title": "Nome do Sistema IoT"
+    },
+    "irrigation_mode": {
+      "type": "string",
+      "enum": [
+        "temporizador",
+        "automatico",
+        "modo_livre"
+      ],
+      "default": "automatico",
+      "title": "Modo de Irriga\u00e7\u00e3o"
+    },
+    "irrigation_active": {
+      "type": "boolean",
+      "default": false,
+      "title": "Irriga\u00e7\u00e3o Ativa"
+    },
+    "schedule_times": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Hor\u00e1rios Programados"
+    },
+    "auto_humidity_threshold": {
+      "type": "number",
+      "default": 40,
+      "title": "Limite de Umidade (%)"
+    },
+    "auto_temp_threshold": {
+      "type": "number",
+      "default": 30,
+      "title": "Limite de Temperatura (\u00b0C)"
+    }
+  },
+  "required": [
+    "name",
+    "crop_type",
+    "iot_system_id"
+  ]
+}
